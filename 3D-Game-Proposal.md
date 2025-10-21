@@ -52,14 +52,17 @@ Each stage introduces unique gameplay elements:
 **Example Related Game Images:**  
 
 ![TastyPlanet](https://github.com/user-attachments/assets/9f16035e-1afd-4f6c-b9ff-7a91ef5993df)
+
 *Figure 1: Tasty Planet – 2D consumption gameplay and scaling mechanic.*  
 
 
 <img width="1200" height="675" alt="KatamariDamacy" src="https://github.com/user-attachments/assets/d91ea109-b62e-4429-a713-a1db447532e7" />
+
 *Figure 2: Katamari Damacy – influence for 3D collection physics and humor.*  
 
 
 ![Spore](https://github.com/user-attachments/assets/e4edd8a0-f38f-48b1-8a71-47696ae8d6cc)
+
 *Figure 3: Spore – evolutionary and stage-based design influence.*
 
 ---
