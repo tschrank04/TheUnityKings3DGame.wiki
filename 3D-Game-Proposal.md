@@ -61,3 +61,27 @@ Each stage introduces unique gameplay elements:
 
 ---
 
+## 3. Gameplay Features and Mechanics  
+
+### Core Gameplay Loop  
+1. **Move:** Explore freely in a 3D environment using smooth physics-based controls.  
+2. **Consume:** Automatically absorb smaller entities that come into contact.  
+3. **Grow:** Increase in size, which gradually unlocks new leveles and objectives.  
+4. **Avoid:** Larger entities and environmental hazards must be avoided until the player is large enough to consume them.  
+5. **Advance:** Reach mass thresholds to transition to larger-scale environments.  
+
+### Environmental Design  
+Each environment is styled around the player’s scale, providing visually distinct stages that grow in scope.  
+
+- **Microbial World:** Microscopic particles, hazards include chemical clusters and protozoa.  
+- **Insect World:** Grassland environment with predators such as ants or beetles.  
+- **Urban World:** Streets, parks, vehicles, and humans.  
+- **Planetary World:** Mountains, forests, oceans, and cities.  
+- **Cosmic World:** Planets and asteroids.  
+
+### Growth Mechanics  
+Objects in the world have defined “mass values.” The player’s mass determines what can or cannot be consumed. Each time the player crosses a mass threshold, visual scale and perspective shift across levels. A real-time growth meter displays growth threshold tracks progress to the next phase. 
+
+The sense of escalation is continuous — early levels may focus on precision, while later stages evoke a godlike feeling of unstoppable expansion.  
+
+---
