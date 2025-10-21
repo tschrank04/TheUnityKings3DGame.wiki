@@ -23,9 +23,9 @@ The player progresses through multiple worlds, from the cellular level to insect
 **Dramatic Elements**  
 - **Challenge:** Players must survive and grow in hostile environments filled with hazards and predators. As the player’s scale increases, the characters vulnerability shifts from small and helpless to all powerful.  
 - **Premise:** A mysterious cosmic organism is born from the smallest unit of matter. It has no purpose other than to consume and evolve, reflecting the natural progression of life and entropy.  
-- **Story:** The game unfolds without explicit dialogue. Instead, players may discover hidden pieces of lore depicting the goo coming from outer space.  
+- **Story:** The game unfolds without explicit dialogue. Instead, players may discover hidden pieces of lore depicting the goo mysteriously coming from outer space.  
 - **Tension and Release:** Each stage transitions from moments of vulnerability to overwhelming strength, capturing the sensation of unstoppable growth.  
-- **Resolution:** Once the player completes final level and consumes the entire planet, the creature achieves transcendence.  
+- **Resolution:** Final level is completed having the blob consuming the entire planet.  
 
 ---
 
