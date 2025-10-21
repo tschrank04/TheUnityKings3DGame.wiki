@@ -85,3 +85,37 @@ Objects in the world have defined “mass values.” The player’s mass determi
 The sense of escalation is continuous — early levels may focus on precision, while later stages evoke a godlike feeling of unstoppable expansion.  
 
 ---
+
+## 4. Interactions and Rules  
+
+**Player Interactions**  
+- **Environment:** Players can collide with or consume environmental objects.
+- **Creatures:** Smaller creatures attempt to flee, while larger ones actively hunt or defend.  
+
+**Player Limitations**  
+- **Size Restrictions:** The player cannot consume objects larger than themselves until they surpass that object's size threshold.
+- **Size Floor:** The players size cannot reduce below the starting size of the level.
+- **Automatic Completion:** The player is unable to continue growing after the level threshold is reached, as the game ends instantaneously after reaching it.
+
+**Rules of Interaction**  
+1. Contact with smaller entities results in immediate absorption and mass gain.  
+2. Collisions with larger entities trigger mass reduction.      
+
+---
+
+## 5. Objectives, Conflict, and Outcome  
+
+**Objectives**  
+- Consume enough material to reach the next scale stage.  
+- Avoid object and creatures with larger mass causing loss of mass.
+- Complete all in game levels 
+
+**Conflict**  
+- Avoid or overcome natural predators and large objects at every scale level.  
+- Starting out, only smallest 1-2 objects of each level are at a consumable mass. Increase enough to achieve the ability to consume larger mass objects.
+
+**Outcomes**  
+- **Victory Condition:** Achieve the final mass, consuming the entire world.  
+- **Failure Condition:** No fail condition, player will remain at starting mass until objects are consumed or level is exited.   
+
+---
