@@ -133,7 +133,7 @@ The sense of escalation is continuous — early levels may focus on precision, w
 - **Settings:** Opens settings menu.
 - **Exit:** Closes the application
 
-<img width="1443" height="600" alt="image" src="https://github.com/user-attachments/assets/da0924c4-72a5-4b1b-819b-f90c72b4f220" />
+<img width="1443" height="500" alt="image" src="https://github.com/user-attachments/assets/da0924c4-72a5-4b1b-819b-f90c72b4f220" />
 
 *Figure 4: Concept layout for main menu interface.*
 
