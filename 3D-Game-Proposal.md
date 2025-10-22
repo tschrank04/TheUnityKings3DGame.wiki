@@ -133,7 +133,7 @@ The sense of escalation is continuous — early levels may focus on precision, w
 - **Settings:** Opens settings menu.
 - **Exit:** Closes the application
 
-<MAIN MENU PLACEHOLDER>
+MAIN MENU PLACEHOLDER
 *Figure 4: Concept layout for main menu interface.*
 
 ### In-Game HUD   
@@ -142,7 +142,7 @@ The sense of escalation is continuous — early levels may focus on precision, w
 - **Mass Indicator:** Displays current mass numerically and visually with a dynamic growth bar.  
 - **Objective Tracker:** Lists the current level's consumption goals.  
 
-<HUD PLACEHOLDER> 
+HUD PLACEHOLDER 
 *Figure 5: Sample HUD layout at mid-scale level.*
 
 ### Pause Menu  
@@ -152,7 +152,7 @@ The sense of escalation is continuous — early levels may focus on precision, w
 - **Settings**  
 - **Exit Game**  
 
-<PAUSE MENU PLACEHOLDER>
+PAUSE MENU PLACEHOLDER
 
 ### Settings Menu  
 - **Sound effect toggle**
