@@ -149,12 +149,11 @@ The sense of escalation is continuous — early levels may focus on precision, w
 
 ### Pause Menu  
 - **Resume**  
-- **Restart Level**  
-- **Return to Main Menu**  
+- **Restart Level**    
 - **Settings**  
 - **Exit Game**  
 
-PAUSE MENU PLACEHOLDER
+<img width="838" height="456" alt="image" src="https://github.com/user-attachments/assets/67bcc920-f831-4ff0-8d7f-16af4b596abd" />
 
 ### Settings Menu  
 - **Sound effect toggle**
