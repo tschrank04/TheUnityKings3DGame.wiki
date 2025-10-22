@@ -125,3 +125,37 @@ The sense of escalation is continuous — early levels may focus on precision, w
 - **Failure Condition:** No fail condition, player will remain at starting mass until objects are consumed or level is exited.   
 
 ---
+
+## 6. Menus and Interfaces  
+
+### Main Menu  
+- **Start Game:** Opens the level selection menu.  
+- **Settings:** Opens settings menu.
+- **Exit:** Closes the application
+
+<MAIN MENU PLACEHOLDER>
+*Figure 4: Concept layout for main menu interface.*
+
+### In-Game HUD   
+
+**HUD Elements Include:**  
+- **Mass Indicator:** Displays current mass numerically and visually with a dynamic growth bar.  
+- **Objective Tracker:** Lists the current level's consumption goals.  
+
+<HUD PLACEHOLDER> 
+*Figure 5: Sample HUD layout at mid-scale level.*
+
+### Pause Menu  
+- **Resume**  
+- **Restart Level**  
+- **Return to Main Menu**  
+- **Settings**  
+- **Exit Game**  
+
+<PAUSE MENU PLACEHOLDER>
+
+### Settings Menu  
+- **Sound effect toggle**
+- **Music toggle** 
+
+---
