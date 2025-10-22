@@ -133,7 +133,7 @@ The sense of escalation is continuous — early levels may focus on precision, w
 - **Settings:** Opens settings menu.
 - **Exit:** Closes the application
 
-<img width="1443" height="750" alt="image" src="https://github.com/user-attachments/assets/da0924c4-72a5-4b1b-819b-f90c72b4f220" />
+<img width="1443" height="600" alt="image" src="https://github.com/user-attachments/assets/da0924c4-72a5-4b1b-819b-f90c72b4f220" />
 
 *Figure 4: Concept layout for main menu interface.*
 
@@ -143,7 +143,8 @@ The sense of escalation is continuous — early levels may focus on precision, w
 - **Mass Indicator:** Displays current mass numerically and visually with a dynamic growth bar.  
 - **Objective Tracker:** Lists the current level's consumption goals.  
 
-HUD PLACEHOLDER 
+<img width="462" height="239" alt="image" src="https://github.com/user-attachments/assets/327bb6ab-015b-4e6e-ba3f-ab2b2d404bd6" /> 
+
 *Figure 5: Sample HUD layout at mid-scale level.*
 
 ### Pause Menu  
