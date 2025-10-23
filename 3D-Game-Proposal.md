@@ -133,7 +133,7 @@ The sense of escalation is continuous — early levels may focus on precision, w
 - **Settings:** Opens settings menu.
 - **Exit:** Closes the application
 
-<img width="1443" height="500" alt="image" src="https://github.com/user-attachments/assets/da0924c4-72a5-4b1b-819b-f90c72b4f220" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/da0924c4-72a5-4b1b-819b-f90c72b4f220" />
 
 *Figure 4: Concept layout for main menu interface.*
 
@@ -160,3 +160,54 @@ The sense of escalation is continuous — early levels may focus on precision, w
 - **Music toggle** 
 
 ---
+
+## 7. Art List
+
+### Visual Assets
+
+| Asset Name | Description | Format | Concept |
+|-------------|--------------|---------|----------|
+| **Player Creature (Micro Stage)** | Small blob-like organism with soft body physics | `.fbx` | <img width="230" height="160" alt="image" src="https://github.com/user-attachments/assets/d2c912a2-07df-4c08-9b7e-8c613caa1277" /> |
+| **Environment Props** | Includes trees, rocks, buildings, cars, and planetary terrain | `.fbx`, `.png` (textures) | <img width="130" height="100" alt="image" src="https://github.com/user-attachments/assets/fc8fd460-b0ba-48fa-82af-8a7a56e19f75" /> <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/881dcdd9-22bc-4523-836d-5d5e5de6c5df" /> |
+
+### Animated Sequences (for 3D Mesh)
+
+1. **Absorb Animation:** The player expands briefly and “envelops” the object.  
+2. **Damage Animation:** The creature recoils and emits a ripple.  
+3. **Level Completion Animation:** A quick pulse animation and sound effect when size goal is reached.  
+
+---
+
+## 8. Audio Assets
+
+### Sound Effects
+
+| Sound Effect | Description | Format |
+|---------------|-------------|---------|
+| **Absorb Sound** | A liquid “gulp” effect played when consuming objects | `.wav` |
+| **Growth Pulse** | Deep bass tone signaling size increase | `.ogg` |
+| **Damage Impact** | Sharp distortion sound when hit by larger objects | `.wav` |
+| **Mass Pulse** | A cheer sound effect when completing a level | `.wav` |
+
+### Music Asset
+
+Two separate ambient electronic tracks played in the menus and in game, respectively - `.mp3`, looping capable
+
+---
+
+## 9. Schedule
+
+| Week | Task Category | Task Description |
+|-------|----------------|------------------|
+| **Week 1** | **Team Setup** | Define roles, establish GitHub repository, set project structure |
+| **Week 2** | **Programming** | Implement basic movement controls and camera system |
+| **Week 3** | **Programming** | Create core absorption and collision detection system |
+| **Week 4** | **Porgramming/Art** | Design UI and HUD layouts, add growth mechanic, mass scaling |
+| **Week 5** | **Art** | Create assets for creatures and objects, conduct playtests of early build |
+| **Week 6** | **Programming** | Implement animations, finalize visuals, debug core mechanics |
+| **Week 7** | **Testing** | Full gameplay test, balance difficulty, debug |
+| **Week 8** | **Final Delivery** | Finish debugging, finalize and package final build |
+
+---
+
+_Last modified: 10/23/2025_
