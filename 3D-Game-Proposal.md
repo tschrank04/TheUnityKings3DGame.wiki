@@ -161,7 +161,20 @@ The sense of escalation is continuous — early levels may focus on precision, w
 
 ---
 
-## 7. Art List
+### 7. Technical Design 
+
+**Game Engine:** Unity
+
+**Primary Platform:** Windows PC
+
+**Scene State Diagram:**
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/a93516f3-74ae-483c-babd-9f1e26c3dde2" />
+
+
+---
+
+## 8. Art List
 
 ### Visual Assets
 
@@ -178,7 +191,7 @@ The sense of escalation is continuous — early levels may focus on precision, w
 
 ---
 
-## 8. Audio Assets
+## 9. Audio Assets
 
 ### Sound Effects
 
@@ -195,7 +208,7 @@ Two separate ambient electronic tracks played in the menus and in game, respecti
 
 ---
 
-## 9. Schedule
+## 10. Schedule
 
 | Week | Task Category | Task Description |
 |-------|----------------|------------------|
