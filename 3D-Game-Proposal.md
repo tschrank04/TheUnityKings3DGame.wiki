@@ -187,6 +187,8 @@ The sense of escalation is continuous — early levels may focus on precision, w
 
 <img width="750" height="300" alt="image" src="https://github.com/user-attachments/assets/2ac2221c-3ae3-48a7-a78f-29220baceb67" />
 
+<img width="750" height="300" alt="image" src="https://github.com/user-attachments/assets/326acdef-ae4a-415c-b533-a7d3b7c2deae" />
+
 
 ---
 
