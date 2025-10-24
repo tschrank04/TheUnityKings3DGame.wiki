@@ -167,11 +167,11 @@ The sense of escalation is continuous — early levels may focus on precision, w
 
 **Primary Platform:** Windows PC
 
-**Scene State Diagram:**
+##Scene State Diagram:##
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/52bc03f0-8173-4c2f-b009-dfc2caf3a55b" />
 
-**Object/Component Diagram:**
+##Object/Component Diagram:##
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/10ee8e55-3366-49d0-9d9c-75c9f89151ba" />
 
