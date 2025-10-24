@@ -183,6 +183,10 @@ The sense of escalation is continuous — early levels may focus on precision, w
 
 <img width="750" height="600" alt="image" src="https://github.com/user-attachments/assets/5fc1fa39-660c-449e-a451-efe53f252c54" />
 
+### Component Flowcharts:
+
+<img width="750" height="300" alt="image" src="https://github.com/user-attachments/assets/2ac2221c-3ae3-48a7-a78f-29220baceb67" />
+
 
 ---
 
