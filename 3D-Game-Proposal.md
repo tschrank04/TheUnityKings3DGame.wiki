@@ -169,7 +169,16 @@ The sense of escalation is continuous — early levels may focus on precision, w
 
 **Scene State Diagram:**
 
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/52bc03f0-8173-4c2f-b009-dfc2caf3a55b" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/52bc03f0-8173-4c2f-b009-dfc2caf3a55b" />
+
+**Object/Component Diagram:
+
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/10ee8e55-3366-49d0-9d9c-75c9f89151ba" />
+
+**Obeject List:**
+
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/95216ad5-251b-4222-92a1-08ab31f80502" />
+
 
 
 ---
