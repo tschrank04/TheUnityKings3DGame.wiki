@@ -161,7 +161,7 @@ The sense of escalation is continuous — early levels may focus on precision, w
 
 ---
 
-### 7. Technical Design 
+## 7. Technical Design 
 
 **Game Engine:** Unity
 
