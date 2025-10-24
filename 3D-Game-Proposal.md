@@ -198,7 +198,7 @@ The sense of escalation is continuous — early levels may focus on precision, w
 | Sound Effect | Description | Format |
 |---------------|-------------|---------|
 | **Absorb Sound** | A liquid “gulp” effect played when consuming objects | `.wav` |
-| **Growth Pulse** | Deep bass tone signaling size increase | `.ogg` |
+| **Growth Pulse** | Deep bass tone signaling size increase | `.wav` |
 | **Damage Impact** | Sharp distortion sound when hit by larger objects | `.wav` |
 | **Mass Pulse** | A cheer sound effect when completing a level | `.wav` |
 
